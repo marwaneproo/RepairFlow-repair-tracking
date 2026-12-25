@@ -1,1 +1,1 @@
-![Architecture RepairFlow team](<./RepairFlow-repair-tracking/architecture/Architecture globale de RepairFlow.png>)
+![Architecture RepairFlow team](<./architecture/Architecture globale de RepairFlow.png>)
