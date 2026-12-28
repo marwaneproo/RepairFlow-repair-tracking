@@ -58,3 +58,27 @@
     </td>
   </tr>
 </table>
+
+## Démonstration & Vérification Base de Données (Module Réparations)
+
+Cette section présente les preuves visuelles de la base de données MySQL et du premier démarrage local de l'application **RepairFlow**, réalisée en équipe conformément aux maquettes **Figma**.
+
+### 1. Bases de données MySQL
+Vérification de la création et de la présence des bases de données sur le serveur local.
+
+![Bases de données MySQL](my%20part/show%20databases.png)
+
+### 2. Tables du module Réparations (5 tables)
+Aperçu des 5 tables implémentées pour ma partie (gestion et suivi des réparations).
+
+![Tables du module Réparations](my%20part/BD%20my%20part%205%20tables%20.png)
+
+### 3. Schéma de la base de données
+Structure relationnelle et organisation des tables de la base de données.
+
+![Schéma de la base de données](my%20part/shema%20de%20BD.png)
+
+### 4. Test 1 — Démarrage de l'application (conformité Figma)
+Premier test de lancement local de l'application sur PC, respectant la maquette d'équipe conçue sur **Figma**.
+
+![Test 1 - Démarrage de l'application](my%20part/test%201.png)
