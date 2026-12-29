@@ -20,6 +20,7 @@ Bloqué > En cours > Terminé > Livré (Annulé si tous annulés) ; code `ATLAS-
 ## Démarrage
 Prérequis : Docker Desktop, JDK 17 ou plus, Eclipse IDE for Java Developers (Maven inclus), Internet au premier import.
 
+
 1. Extraire le ZIP.
 2. Dans le dossier `repairflow` : `docker compose up -d db adminer`
    (ne pas lancer le service `dev` : son dossier `docker/dev` appartient au projet d'équipe et n'est pas dans ce ZIP).
