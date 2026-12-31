@@ -18,6 +18,7 @@ import ma.repairflow.repair.model.RepairStatus;
 import ma.repairflow.repair.validation.RepairValidator;
 
 class RepairRulesTest {
+    
 
     @Test
     void overallStatusFollowsPriority() {
